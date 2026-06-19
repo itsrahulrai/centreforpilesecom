@@ -19,10 +19,35 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
 <body>
 
 <div class="admin-sidebar" id="adminSidebar">
-    <div class="sidebar-logo">
-        <span>Sanni Cad Cam</span>
-        <small>Admin Panel</small>
-    </div>
+    <div class="sidebar-logo"
+     style="
+        padding:10px;
+        margin:12px;
+        background:#fff;
+        border-radius:10px;
+        box-shadow:0 6px 18px rgba(0,0,0,.06);
+        text-align:center;
+     ">
+    <a class="navbar-brand d-flex align-items-center justify-content-center"
+       href="{{ route('home') }}">
+        @if (setting('site_logo'))
+            <img src="{{ asset('public/storage/' . setting('site_logo')) }}"
+                 alt="{{ config('app.name') }}"
+                 style="
+                    width:100%;
+                    max-width:190px;
+                    max-height:75px;
+                    height:auto;
+                    object-fit:contain;
+                    display:block;
+                    margin:auto;
+                    border-radius:6px;
+                 ">
+        @else
+            <p>Logo</p>
+        @endif
+    </a>
+</div>
     <nav class="sidebar-nav">
         <div class="sidebar-section">Main</div>
         <a href="{{ route('admin.dashboard') }}" class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}">
@@ -33,9 +58,10 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
           <a href="{{ route('admin.categories.index') }}" class="nav-link {{ request()->routeIs('admin.categories.*') ? 'active' : '' }}">
             <i class="bi bi-grid"></i> Categories
         </a>
+         {{--         
         <a href="{{ route('admin.subcategories.index') }}" class="nav-link {{ request()->routeIs('admin.subcategories.*') ? 'active' : '' }}">
             <i class="bi bi-grid-3x3-gap"></i> Subcategories
-        </a>
+        </a> --}}
         <a href="{{ route('admin.products.index') }}" class="nav-link {{ request()->routeIs('admin.products.*') ? 'active' : '' }}">
             <i class="bi bi-box-seam"></i> Products
         </a>

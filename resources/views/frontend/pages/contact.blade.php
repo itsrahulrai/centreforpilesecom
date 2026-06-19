@@ -2,142 +2,238 @@
 @section('title', 'Contact Us')
 @push('styles')
     <style>
-      .branch-section{
+     /*================================================
+BRANCH SECTION
+================================================*/
+
+.branch-section{
     background: var(--kkt-bg);
     position: relative;
 }
 
 .section-badge{
-    display: inline-block;
-    color: var(--kkt-secondary);
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    margin-bottom: 12px;
+    display:inline-block;
+    color:var(--kkt-secondary);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:12px;
 }
 
 .section-title{
-    font-size: 44px;
-    font-weight: 800;
-    color: var(--kkt-dark);
-    margin-bottom: 15px;
+    font-size:42px;
+    font-weight:800;
+    color:var(--kkt-dark);
+    margin-bottom:15px;
 }
 
 .section-desc{
-    color: var(--kkt-muted);
-    max-width: 650px;
-    margin: auto;
+    max-width:650px;
+    margin:auto;
+    color:var(--kkt-muted);
+    font-size:16px;
 }
+
+
+/*================================================
+CARD
+================================================*/
 
 .branch-card{
-    background: var(--kkt-card);
-    border-radius: var(--kkt-radius);
-    padding: 35px;
-    height: 100%;
-    position: relative;
-    overflow: hidden;
-    box-shadow: var(--kkt-shadow);
-    transition: .4s ease;
-    border: 1px solid var(--kkt-border);
-}
-
-.branch-card::before{
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 5px;
-    background: var(--kkt-gradient);
+    background:#fff;
+    border:1px solid var(--kkt-border);
+    border-radius:22px;
+    padding:25px;
+    height:100%;
+    position:relative;
+    overflow:hidden;
+    box-shadow:
+        0 10px 30px rgba(181,23,54,.04),
+        0 15px 40px rgba(217,90,11,.06);
+    transition:.4s ease;
 }
 
 .branch-card:hover{
-    transform: translateY(-8px);
+    transform:translateY(-8px);
 }
+
+.branch-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:4px;
+    background:var(--kkt-gradient);
+}
+
+
+/*================================================
+ICON
+================================================*/
 
 .branch-icon{
-    width: 70px;
-    height: 70px;
-    border-radius: 50%;
-    background: var(--kkt-gradient);
-    color: #fff;
-    font-size: 26px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 25px;
-    box-shadow: 0 10px 30px rgba(181,23,54,.15);
+    width:55px;
+    height:55px;
+    border-radius:16px;
+    background:var(--kkt-gradient);
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+    margin-bottom:18px;
 }
+
+
+/*================================================
+TITLE
+================================================*/
 
 .branch-card h4{
-    font-size: 30px;
-    font-weight: 700;
-    color: var(--kkt-dark);
-    margin-bottom: 15px;
+    font-size:25px;
+    font-weight:700;
+    color:var(--kkt-dark);
+    margin-bottom:12px;
 }
+
+
+/*================================================
+PHONE
+================================================*/
 
 .branch-phone{
-    color: var(--kkt-primary);
-    font-weight: 600;
-    margin-bottom: 15px;
+    font-size:15px;
+    font-weight:600;
+    color:var(--kkt-primary);
+    margin-bottom:15px;
 }
+
+.branch-phone i{
+    margin-right:7px;
+}
+
+
+/*================================================
+ADDRESS
+================================================*/
 
 .branch-address{
-    color: var(--kkt-text);
-    line-height: 1.9;
-    margin-bottom: 25px;
+    color:var(--kkt-text);
+    font-size:14px;
+    line-height:1.8;
+    margin-bottom:18px;
 }
 
+
+/*================================================
+BUSINESS HOURS BOX
+================================================*/
+
 .branch-time{
-    background: var(--kkt-light);
-    border: 1px solid var(--kkt-border);
-    padding: 20px;
-    border-radius: var(--kkt-radius-sm);
+    background:var(--kkt-light);
+    border:1px solid var(--kkt-border);
+    border-radius:16px;
+    padding:16px;
 }
 
 .branch-time h6{
-    font-size: 17px;
-    font-weight: 700;
-    color: var(--kkt-dark);
-    margin-bottom: 10px;
+    font-size:15px;
+    font-weight:700;
+    color:var(--kkt-dark);
+    margin-bottom:10px;
 }
 
 .branch-time span{
-    display: block;
-    color: var(--kkt-text);
-    font-size: 15px;
+    display:block;
+    font-size:14px;
+    color:var(--kkt-text);
+    line-height:1.7;
 }
 
+
+/*================================================
+BUTTONS
+================================================*/
+
 .branch-btns{
-    margin-top: 25px;
-    display: flex;
-    gap: 12px;
+    display:flex;
+    gap:10px;
+    margin-top:18px;
 }
 
 .branch-btn{
-    flex: 1;
-    text-align: center;
-    text-decoration: none;
-    padding: 12px 18px;
-    border-radius: 14px;
-    font-weight: 600;
-    transition: .3s;
+    flex:1;
+    height:42px;
+    border-radius:12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
 }
 
 .branch-call{
-    background: var(--kkt-gradient);
-    color: #fff;
+    background:var(--kkt-gradient);
+    color:#fff;
 }
 
 .branch-map{
-    background: var(--kkt-light);
-    color: var(--kkt-primary);
-    border: 1px solid var(--kkt-border);
+    background:var(--kkt-light);
+    color:var(--kkt-primary);
+    border:1px solid var(--kkt-border);
 }
 
 .branch-btn:hover{
-    transform: translateY(-3px);
+    transform:translateY(-3px);
+}
+
+
+/*================================================
+RESPONSIVE
+================================================*/
+
+@media(max-width:991px){
+
+    .section-title{
+        font-size:34px;
+    }
+
+    .branch-card{
+        padding:22px;
+    }
+
+    .branch-card h4{
+        font-size:22px;
+    }
+
+}
+
+@media(max-width:767px){
+
+    .section-title{
+        font-size:28px;
+    }
+
+    .section-desc{
+        font-size:14px;
+    }
+
+    .branch-card{
+        padding:20px;
+    }
+
+    .branch-btns{
+        flex-direction:column;
+    }
+
+    .branch-btn{
+        width:100%;
+    }
+
 }
     </style>
 @endpush
@@ -298,7 +394,7 @@
             <div class="row g-4">
 
                 {{-- Branch --}}
-                <div class="col-lg-4 col-md-6">
+                <div class="col-lg-3 col-md-6">
                     <div class="branch-card">
                         <div class="branch-icon">
                             <i class="bi bi-geo-alt-fill"></i>
@@ -324,7 +420,7 @@
                 </div>
 
                 {{-- Branch --}}
-                <div class="col-lg-4 col-md-6">
+                <div class="col-lg-3 col-md-6">
                     <div class="branch-card">
                         <div class="branch-icon">
                             <i class="bi bi-geo-alt-fill"></i>
@@ -350,7 +446,7 @@
                 </div>
 
                 {{-- Branch --}}
-                <div class="col-lg-4 col-md-6">
+                <div class="col-lg-3 col-md-6">
                     <div class="branch-card">
                         <div class="branch-icon">
                             <i class="bi bi-geo-alt-fill"></i>
@@ -371,6 +467,59 @@
                         <div class="branch-time">
                             <h6>Business Hours</h6>
                             <span>Sat : 7:00 PM - 8:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                 {{-- Branch --}}
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="branch-card">
+                        <div class="branch-icon">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+
+                        <h4>Tilak Nagar</h4>
+
+                        <p class="branch-phone">
+                            <i class="bi bi-telephone-fill"></i>
+                            +91-7042452308
+                        </p>
+
+                        <p class="branch-address">
+                            B-14, F/F, WZ-6/7, Ganesh Nagar,
+                            Tilak Nagar, Delhi 110018
+                        </p>
+
+                        <div class="branch-time">
+                            <h6>Business Hours</h6>
+                            <span>Monday To Sunday : 8:00 AM - 8:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                 {{-- Branch --}}
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="branch-card">
+                        <div class="branch-icon">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+
+                        <h4>Dwarka</h4>
+
+                        <p class="branch-phone">
+                            <i class="bi bi-telephone-fill"></i>
+                            +91-7303909004
+                        </p>
+
+                        <p class="branch-address">
+                            F C, Pathak Shop, AT D-418 G/F,
+                            Sector-7, Harijan Basti Palam,
+                            Dwarka, Delhi 110077
+                        </p>
+
+                        <div class="branch-time">
+                            <h6>Business Hours</h6>
+                            <span>Monday To Sunday : 8:00 AM - 8:00 PM</span>
                         </div>
                     </div>
                 </div>

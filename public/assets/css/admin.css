@@ -1,38 +1,54 @@
- :root {
+:root {
 
-    /* ===== Premium Navy Gold Admin Theme ===== */
+    /* ===== Premium Dark Medical Admin Theme ===== */
 
-    --admin-primary:   #E9620C;   /* Royal Navy */
-    --admin-secondary: #D6C6A5;   /* Soft Champagne */
-    --admin-accent:    #C8A951;   /* Luxury Gold */
+    --admin-primary:   #B51736;   /* Rich Red */
+    --admin-secondary: #D95A0B;   /* Deep Orange */
+    --admin-accent:    #F6B36B;   /* Soft Gold */
 
-    --admin-light:     #FAF7F2;   /* Warm Cream */
-    --admin-dark:      #1B2430;
+    /* Backgrounds */
+    --admin-bg:        #121826;
+    --admin-card:      #1B2430;
+    --admin-light:     #202B3C;
+    --admin-dark:      #F9FAFB;
 
-    --admin-sidebar:   #162132;   /* Deep Navy Sidebar */
+    /* Sidebar */
+    --admin-sidebar:   #0F172A;
     --admin-sidebar-w: 260px;
 
-    --admin-bg:        #FFFFFF;
-    --admin-card:      #FFFFFF;
+    /* Text */
+    --admin-text:      #E5E7EB;
+    --admin-muted:     #9CA3AF;
 
-    --admin-text:      #374151;
-    --admin-muted:     #7B8190;
+    /* Border */
+    --admin-border:    rgba(255,255,255,.08);
 
-    --admin-border:    #EEE6D8;
+    /* Shadow */
+    --admin-shadow:
+        0 10px 30px rgba(0,0,0,.25),
+        0 20px 50px rgba(181,23,54,.10);
 
-    --admin-shadow:    0 12px 35px rgba(30,58,95,0.10);
+    /* Radius */
+    --admin-radius:    24px;
+    --admin-radius-sm: 14px;
 
-    --admin-radius:    20px;
-    --admin-radius-sm: 12px;
-
+    /* Main Gradient */
     --admin-gradient:
-        linear-gradient(135deg,#E9620C,#F7A248);
+        linear-gradient(
+            135deg,
+            #A31532 0%,
+            #C92D2D 45%,
+            #E36A1A 100%
+        );
 
+    /* Accent Gradient */
     --admin-gold-gradient:
-        linear-gradient(135deg,#C8A951,#E6D39B);
+        linear-gradient(
+            135deg,
+            #D95A0B,
+            #F6B36B
+        );
 }
-
-    
 
 
         * { font-family: 'Poppins', sans-serif; }

@@ -146,12 +146,12 @@
             <div class="container">
                 <div class="section-header text-center mb-5">
                     <span class="category-mini-title">
-                        Genuine Components
+                        Trusted Healthcare
                     </span>
                     <h2 class="category-main-title">
-                       Laser Spare Parts
+                        Popular Medicines
                     </h2>
-                    <p>Quality parts for reliable performance.</p>
+                    <p>Top-selling medicines and wellness essentials.</p>
                 </div>
 
                 <div class="row g-3">
@@ -168,14 +168,18 @@
    
     {{-- Flash Sale --}}
     @if ($saleProducts->count())
-        <section class="py-5" style="background: linear-gradient(135deg, #f07b4d, #e78761);">
+        <section class="py-5" style="
+                    background:
+                    radial-gradient(circle at top right, rgba(255,255,255,.08), transparent 25%),
+                    linear-gradient(135deg, #0B3C49 0%, #0E5A68 40%, #0A9396 100%);
+                    ">
             <div class="container"> 
                 <div class="section-header" style="color:#fff;">
                     <span
                         style="background:rgba(255,255,255,.15);color:#fff;padding:5px 14px;border-radius:20px;font-size:.78rem;font-weight:600;display:inline-block;margin-bottom:10px;">
-                        Limited Time</span>
-                    <h2 style="color:#fff;">Laser Cutting Machine</h2>
-                    <p style="color:rgba(255,255,255,.7);"> Precision cutting for industrial applications.</p>
+                        Recommended</span>
+                    <h2 style="color:#fff;">Daily Care</h2>
+                    <p style="color:rgba(255,255,255,.7);"> Carefully selected products for your daily wellness.</p>
                 </div>
                 <div class="row g-3">
                     @foreach ($saleProducts as $product)
@@ -192,12 +196,12 @@
             <div class="container">
                 <div class="section-header text-center mb-5">
                     <span class="category-mini-title">
-                        Advanced Marking
+                        Latest Collection
                     </span>
                     <h2 class="category-main-title">
-                       Laser Marking Machine
+                         New Arrivals
                     </h2>
-                    <p>Permanent and precise marking solutions.</p>
+                    <p>Newly added medicines and healthcare essentials.</p>
                 </div>
 
                 <div class="row g-3">
@@ -215,12 +219,12 @@
             <div class="container">
                 <div class="section-header text-center mb-5">
                     <span class="category-mini-title">
-                         Precision Engineering
+                          Customer Favorites
                     </span>
                     <h2 class="category-main-title">
-                       CNC Router
+                        Best Sellers
                     </h2>
-                    <p>High-precision CNC routing solutions.</p>
+                    <p>Most trusted and frequently purchased products.</p>
                 </div>
 
 

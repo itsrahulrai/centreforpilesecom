@@ -70,6 +70,9 @@ body{
             rgba(181,23,54,.04), transparent 30%),
         #FCFAF8;
 }
+
+
+
 /* ============================================================
    TOPBAR
 ============================================================ */
@@ -919,23 +922,36 @@ footer .logo {
 }
 
 /* Card background colors by position */
-.col-xl-3:nth-child(1) .simple-category-card {
-    background: linear-gradient(135deg, #fff8f1, #ffe8d9);
+.col-xl-3:nth-child(1) .simple-category-card{
+    background: linear-gradient(135deg,#E8FFF6,#CFF7E7);
 }
-.col-xl-3:nth-child(2) .simple-category-card {
-    background: linear-gradient(135deg, #f4f7ff, #e4ecff);
+
+.col-xl-3:nth-child(2) .simple-category-card{
+    background: linear-gradient(135deg,#EDF7FF,#D9EBFF);
 }
-.col-xl-3:nth-child(3) .simple-category-card {
-    background: linear-gradient(135deg, #fffbef, #fff0c9);
+
+.col-xl-3:nth-child(3) .simple-category-card{
+    background: linear-gradient(135deg,#FFF8EC,#FFEBC9);
 }
-.col-xl-3:nth-child(4) .simple-category-card {
-    background: linear-gradient(135deg, #f2fff7, #ddf8ea);
+
+.col-xl-3:nth-child(4) .simple-category-card{
+    background: linear-gradient(135deg,#F2FFFF,#DDF7F8);
 }
-.col-xl-3:nth-child(5) .simple-category-card {
-    background: linear-gradient(135deg, #f8f5ff, #e9ddff);
+
+.col-xl-3:nth-child(5) .simple-category-card{
+    background: linear-gradient(135deg,#F8F4FF,#E7DBFF);
 }
-.col-xl-3:nth-child(6) .simple-category-card {
-    background: linear-gradient(135deg, #fff5f5, #ffe1e1);
+
+.col-xl-3:nth-child(6) .simple-category-card{
+    background: linear-gradient(135deg,#FFF5F5,#FFE5E5);
+}
+
+.col-xl-3:nth-child(7) .simple-category-card{
+    background: linear-gradient(135deg,#F4FFF5,#DDF8E1);
+}
+
+.col-xl-3:nth-child(8) .simple-category-card{
+    background: linear-gradient(135deg,#F6FAFF,#E1EDFF);
 }
 
 @media (max-width: 991px) {
@@ -3144,3 +3160,6 @@ background: linear-gradient(
     border: 0;
     display: block;
 }
+
+
+/* contactus */
