@@ -21,105 +21,45 @@
     </div>
 
 
-    {{-- =========================
-        ABOUT SECTION
-    ========================== --}}
-    <section class="about-hero">
-        <div class="container">
 
-            <div class="row align-items-center g-lg-5 g-4">
+        {{-- =========================
+            ABOUT SECTION
+        ========================== --}}
+        <section class="about-hero">
+            <div class="container">
 
-                {{-- LEFT CONTENT --}}
-                <div class="col-lg-6">
+                <div class="row align-items-center g-lg-5 g-4">
 
-                    <span class="about-badge">
-                        Welcome To Sanni Cad Cam Private Limited
-                    </span>
+                    {{-- LEFT CONTENT --}}
+                    <div class="col-lg-6">
 
-                    <h1 class="about-title">
-                        Leading Manufacturer of
-                        <span>CNC & Laser</span>
-                        Solutions
-                    </h1>
+                        <span class="about-badge">
+                            Welcome To Centre For Piles & Fistula
+                        </span>
 
-                    <p class="about-description">
-                        <strong>Sanni Cad Cam Private Limited</strong> is reckoned among the principal manufacturers
-                        of CNC Router Spare Parts, Laser Marking Machines, CNC Routers, Laser Cutting Machines,
-                        CNC Engraving Machines, Eco Solvent Printers, Digital Inkjet Printers, Laser Engraving Systems,
-                        Laser Cutting Systems, Laser Marking Systems, Lamination Machines, Cold Lamination Machines,
-                        and Vinyl Cutters/Plotters.
-                    </p>
-                    <p class="about-description mt-3">
-                        We are one of the most trusted companies engaged in offering a wide range of industrial
-                        machinery and automation solutions for various sectors. Our products are recognized for
-                        their superior quality, reliability, easy installation, low maintenance requirements,
-                        and cost-effective performance.
-                    </p>
-                    <div class="row">
+                        <h1 class="about-title">
+                            We Provide the
+                            <span>Highest Level of Care</span>
+                        </h1>
 
-                        <div class="col-sm-6 mb-3">
-                            <div class="about-feature">
-                                <div class="about-icon">
-                                    <i class="bi bi-cpu"></i>
-                                </div>
-                                <div>
-                                    <h6>Advanced Technology</h6>
-                                    <p>Latest CNC & Laser solutions</p>
-                                </div>
-                            </div>
-                        </div>
+                        <p class="about-description">
+                            <strong>Centre For Piles & Fistula</strong> is one of the leading centres in Delhi/NCR, offering a perfect blend of Ayurveda and modern science for the treatment of Ano-Rectal disorders. We specialize in providing effective treatment for Piles, Fistula, Fissure, Rectal Polyps, and Pilonidal Sinus.
+                        </p>
 
-                        <div class="col-sm-6 mb-3">
-                            <div class="about-feature">
-                                <div class="about-icon">
-                                    <i class="bi bi-tools"></i>
-                                </div>
-                                <div>
-                                    <h6>Quality Products</h6>
-                                    <p>Reliable & durable machinery</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col-sm-6 mb-3">
-                            <div class="about-feature">
-                                <div class="about-icon">
-                                    <i class="bi bi-people"></i>
-                                </div>
-                                <div>
-                                    <h6>Expert Team</h6>
-                                    <p>Experienced engineers & staff</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="col-sm-6 mb-3">
-                            <div class="about-feature">
-                                <div class="about-icon">
-                                    <i class="bi bi-truck"></i>
-                                </div>
-                                <div>
-                                    <h6>Timely Delivery</h6>
-                                    <p>Fast service across India</p>
-                                </div>
-                            </div>
-                        </div>
+                        <p class="about-description mt-3">
+                            Our aim is to improve the quality of human health through time-tested Ayurvedic therapies and Kshar Sutra treatment. Supported by experienced professionals, we carefully study every patient's condition and provide safe, natural, and cost-effective solutions for long-lasting relief and overall wellness.
+                        </p>
 
                     </div>
 
-                </div>
+                    {{-- RIGHT IMAGE --}}
+                    <div class="col-lg-6">
 
+                        <div class="about-image-wrapper">
 
-                {{-- RIGHT IMAGE --}}
-                <div class="col-lg-6">
-
-                    <div class="about-image-wrapper">
-
-                        <img src="{{ base_public_url('assets/img/about-us.png') }}" alt="About Us" class="about-main-image">
-
-                        <div class="experience-box">
-                            <h2>10+</h2>
-                            <p>Years Industry Experience</p>
+                            <img src="{{ base_public_url('assets/img/about-us.png') }}"
+                                alt="Centre For Piles & Fistula"
+                                class="about-main-image">
                         </div>
 
                     </div>
@@ -127,10 +67,10 @@
                 </div>
 
             </div>
+        </section>
 
-        </div>
-    </section>
 
+   
 
 
 

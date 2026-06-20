@@ -236,4 +236,10 @@ $(document).on('click', '.delete-image', function() {
         .done(() => btn.closest('.position-relative').remove());
 });
 </script>
+
+<script>
+new Jodit('#description-editor', {
+    height: 350
+});
+</script>
 @endpush

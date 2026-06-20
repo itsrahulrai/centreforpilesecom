@@ -565,16 +565,41 @@ footer .logo {
     transform: scale(.98);
 }
 
-@media(max-width:576px){
+/* Mobile */
+@media (max-width:576px){
+
     .btn-add-to-cart{
-        height: 44px;
-        font-size: 14px !important;
-        padding: 0 18px !important;
+        width: 42px !important;
+        height: 42px !important;
+        min-height: 42px !important;
+        padding: 0 !important;
+        border-radius: 12px !important;
+        flex-shrink: 0;
+    }
+
+    .btn-add-to-cart span{
+        display: none; /* hide text if present */
     }
 
     .btn-add-to-cart i{
-        font-size: 16px;
+        font-size: 14px !important;
+        margin: 0 !important;
     }
+
+}
+@media (max-width:380px){
+
+    .btn-add-to-cart{
+        width: 38px !important;
+        height: 38px !important;
+        min-height: 38px !important;
+        border-radius: 10px !important;
+    }
+
+    .btn-add-to-cart i{
+        font-size: 13px !important;
+    }
+
 }
 
 /* ============================================================
@@ -1077,7 +1102,7 @@ footer .logo {
     margin-bottom: 24px;
 }
 .about-title span {
-    color: #E95E02;
+    color: var(--kkt-primary);
 }
 
 .about-description {
